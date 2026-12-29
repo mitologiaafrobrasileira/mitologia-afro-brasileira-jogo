@@ -1,0 +1,42 @@
+{
+  "name": "Mitologia Afro-Brasileira",
+  "short_name": "Mitologia Afro-Brasileira",
+  "description": "Card game por turnos com orixás e entidades afro-brasileiras: campanha Caminho do Axé, Torre dos Orixás, batalha livre, PvP online e cutscenes.",
+  "lang": "pt-BR",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#120c07",
+  "theme_color": "#120c07",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "prefer_related_applications": false
+}
