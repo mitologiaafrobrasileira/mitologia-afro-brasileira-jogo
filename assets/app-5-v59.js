@@ -944,8 +944,8 @@ function applySkipCutscenesUI(){
    habilidade nível 3 (★★★) nunca usa este vídeo — ela tem a animação
    curtinha de perfil + nome (playRank3). Não ligar EX_VIDEO à ★★★.
    Ele envia cada vídeo com o nome do orixá embaixo; ao receber, salvar em
-   assets/cutscenes/<id>.mp4 e acrescentar UMA linha aqui, ex.:
-     esu:"assets/cutscenes/esu.mp4",
+   https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/<id>.mp4 e acrescentar UMA linha aqui, ex.:
+     esu:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/esu.mp4",
    Quem estiver neste registro usa o vídeo na EX COM O ÁUDIO ORIGINAL do
    vídeo (a voz já está no momento exato da fala; nada de voz de IA por
    cima); quem não estiver, segue na cutscene de arte
@@ -953,42 +953,42 @@ function applySkipCutscenesUI(){
    sozinhos: só entra o que ele enviar e confirmar, um por um, para não
    misturar cutscene de um orixá com a de outro. */
 const EX_VIDEO={
- yemoja:"assets/cutscenes/yemoja.mp4",
- logun:"assets/cutscenes/logun.mp4",
- oxum:"assets/cutscenes/oxum.mp4",
- oya:"assets/cutscenes/oya.mp4",
- nana:"assets/cutscenes/nana.mp4",
- obatala:"assets/cutscenes/obatala.mp4",
- esu:"assets/cutscenes/esu.mp4",
- ogun:"assets/cutscenes/ogun.mp4",
- oxossi:"assets/cutscenes/oxossi.mp4",
- osanyin:"assets/cutscenes/osanyin.mp4",
- obaluaye:"assets/cutscenes/obaluaye.mp4",
- oxumare:"assets/cutscenes/oxumare.mp4",
- xango:"assets/cutscenes/xango.mp4",
- oxumiponda:"assets/cutscenes/oxumiponda.mp4",
- logunprincipe:"assets/cutscenes/logunprincipe.mp4",
- oxossiibualamo:"assets/cutscenes/oxossiibualamo.mp4",
- esuina:"assets/cutscenes/esuina.mp4",
- ogunja:"assets/cutscenes/ogunja.mp4",
- ayra:"assets/cutscenes/ayra.mp4",
- oxoguian:"assets/cutscenes/oxoguian.mp4",
- jagun:"assets/cutscenes/jagun.mp4",
- nanaibiri:"assets/cutscenes/nanaibiri.mp4",
- oxolufan:"assets/cutscenes/oxolufan.mp4",
- esuona:"assets/cutscenes/esuona.mp4",
- apaoka:"assets/cutscenes/apaoka.mp4",
- xangoaganju:"assets/cutscenes/xangoaganju.mp4",
- oyaraiofogo:"assets/cutscenes/oyaraiofogo.mp4",
- oba:"assets/cutscenes/oba.mp4",
- ewa:"assets/cutscenes/ewa.mp4",
- trancarua:"assets/cutscenes/trancarua.mp4",
- tiriri:"assets/cutscenes/tiriri.mp4",
- marabo:"assets/cutscenes/marabo.mp4",
- padilha:"assets/cutscenes/padilha.mp4",
- mulambo:"assets/cutscenes/mulambo.mp4",
- setesaias:"assets/cutscenes/setesaias.mp4",
- cuca:"assets/cutscenes/cuca.mp4"
+ yemoja:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/yemoja.mp4",
+ logun:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/logun.mp4",
+ oxum:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxum.mp4",
+ oya:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oya.mp4",
+ nana:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/nana.mp4",
+ obatala:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/obatala.mp4",
+ esu:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/esu.mp4",
+ ogun:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/ogun.mp4",
+ oxossi:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxossi.mp4",
+ osanyin:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/osanyin.mp4",
+ obaluaye:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/obaluaye.mp4",
+ oxumare:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxumare.mp4",
+ xango:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/xango.mp4",
+ oxumiponda:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxumiponda.mp4",
+ logunprincipe:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/logunprincipe.mp4",
+ oxossiibualamo:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxossiibualamo.mp4",
+ esuina:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/esuina.mp4",
+ ogunja:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/ogunja.mp4",
+ ayra:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/ayra.mp4",
+ oxoguian:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxoguian.mp4",
+ jagun:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/jagun.mp4",
+ nanaibiri:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/nanaibiri.mp4",
+ oxolufan:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oxolufan.mp4",
+ esuona:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/esuona.mp4",
+ apaoka:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/apaoka.mp4",
+ xangoaganju:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/xangoaganju.mp4",
+ oyaraiofogo:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oyaraiofogo.mp4",
+ oba:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/oba.mp4",
+ ewa:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/ewa.mp4",
+ trancarua:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/trancarua.mp4",
+ tiriri:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/tiriri.mp4",
+ marabo:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/marabo.mp4",
+ padilha:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/padilha.mp4",
+ mulambo:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/mulambo.mp4",
+ setesaias:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/setesaias.mp4",
+ cuca:"https://mitologia-afro-brasileira-arquivos-mitologiaafrobrasileira-3593.vercel.app/cutscenes/cuca.mp4"
 };
 const exVideoOf=cid=>EX_VIDEO[cid]||null;
 /* Pré-carga dos vídeos da EX (PERF PC 2026-12-25): NÃO existe mais fila
