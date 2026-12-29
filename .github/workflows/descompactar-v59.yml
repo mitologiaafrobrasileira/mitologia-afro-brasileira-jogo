@@ -1,0 +1,46 @@
+name: Descompactar v59
+on:
+  push:
+    paths:
+      - '.github/workflows/descompactar-v59.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  descompactar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair zips para a arvore do repo
+        run: |
+          set -e
+          mkdir -p /tmp/extract
+          for z in jogo-lote1.zip jogo-lote2.zip jogo-lote3.zip jogo-lote4.zip jogo-lote5.zip; do
+            echo "== $z"
+            unzip -o "$z" -d /tmp/extract
+          done
+          echo '--- arvore extraida (topo) ---'
+          find /tmp/extract -maxdepth 2 | sort
+          src=/tmp/extract
+          if [ ! -e "$src/index.html" ] && [ ! -d "$src/api" ] && [ ! -d "$src/assets" ]; then
+            count=$(find "$src" -mindepth 1 -maxdepth 1 | wc -l)
+            only=$(find "$src" -mindepth 1 -maxdepth 1)
+            if [ "$count" -eq 1 ] && [ -d "$only" ]; then
+              src="$only"
+            fi
+          fi
+          echo "src=$src"
+          cp README.md /tmp/README.md.bak
+          cp -a "$src"/. ./
+          cp /tmp/README.md.bak README.md
+          rm -f jogo-lote1.zip jogo-lote2.zip jogo-lote3.zip jogo-lote4.zip jogo-lote5.zip
+          rm -f .github/workflows/descompactar-v59.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          echo '--- total de arquivos ---'
+          find . -type f -not -path './.git/*' | wc -l
+          find . -type f -not -path './.git/*' | sort
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Código do jogo v59'
+          git push
